@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko" data-theme="paper">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>design-kit — 컴포넌트 데모</title>
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="components.css" />
+  <style>
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+      transition:background .25s,color .25s;padding:40px 5vw 80px}
+    h1{font-family:var(--font-serif);letter-spacing:-.04em;font-size:clamp(34px,5vw,54px);margin:0 0 6px}
+    .sub{color:var(--muted);margin:0 0 26px}
+    .themes{display:flex;gap:8px;margin-bottom:30px}
+    section{max-width:760px;display:grid;gap:18px}
+    .row-demo{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  </style>
+</head>
+<body>
+  <h1>design-kit</h1>
+  <p class="sub">시맨틱 6변수(--bg/--ink/--muted/--line/--panel/--accent)만 재정의하면 테마가 바뀝니다.</p>
+
+  <div class="themes">
+    <button class="hub-btn" onclick="document.documentElement.dataset.theme='paper'">paper</button>
+    <button class="hub-btn" onclick="document.documentElement.dataset.theme='console'">console</button>
+    <button class="hub-btn" onclick="document.documentElement.dataset.theme='sepia'">sepia</button>
+  </div>
+
+  <section>
+    <div class="hub-card">
+      <div class="row-demo" style="margin-bottom:14px">
+        <span class="hub-chip">칩</span>
+        <span class="hub-chip hub-chip--on">선택된 칩</span>
+        <span class="hub-chip hub-ok">● ok</span>
+        <span class="hub-chip hub-warn">● warn</span>
+        <span class="hub-chip hub-danger">● danger</span>
+      </div>
+      <div class="row-demo" style="margin-bottom:14px">
+        <button class="hub-btn hub-btn--primary">주 액션</button>
+        <button class="hub-btn">보조 액션</button>
+      </div>
+      <input class="hub-input" placeholder="hub-input — 포커스해 보세요" style="margin-bottom:14px" />
+      <div class="hub-bar" style="margin-bottom:16px"><i style="width:72%"></i></div>
+      <div class="hub-ledger">
+        <div class="row"><span>활용도 7 × 10</span><b class="hub-ok">+70</b></div>
+        <div class="row"><span>구색 보강</span><b class="hub-ok">+25</b></div>
+        <div class="row"><span>중복 감점 (2벌)</span><b class="hub-danger">−10</b></div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

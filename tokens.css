@@ -1,0 +1,67 @@
+/* design-kit / tokens.css
+ * web-hub 공용 디자인 토큰. 컴포넌트(components.css)는 아래 시맨틱 6변수만 소비한다.
+ * 앱은 6변수만 재정의하면 자기 테마가 된다 (web-hub#29 계약).
+ * 원천: Cha-Ji/design-kit — 앱에는 vendoring.
+ */
+
+:root {
+	/* ── 시맨틱 6변수 (앱별 재정의 대상) ─────────────────────── */
+	--bg: #ece9e2;      /* 페이지 배경 */
+	--ink: #182022;     /* 본문/제목 */
+	--muted: #697274;   /* 보조 텍스트 */
+	--line: rgba(24, 32, 34, 0.16); /* 보더/구분선 */
+	--panel: #f8f5ec;   /* 카드/패널 표면 */
+	--accent: #17283a;  /* 포인트(버튼/링크/게이지) */
+
+	/* ── 상태 컬러 (공통) ────────────────────────────────────── */
+	--ok: #2f8f5b;
+	--warn: #c98a2b;
+	--danger: #b5546a;
+
+	/* ── 타이포 ─────────────────────────────────────────────── */
+	--font-serif: 'Noto Serif KR', 'Noto Serif CJK KR', Georgia, serif;
+	--font-sans: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+	--font-mono: 'JetBrains Mono', 'D2Coding', ui-monospace, Consolas, monospace;
+
+	/* ── 스케일 ─────────────────────────────────────────────── */
+	--radius-s: 10px;
+	--radius-m: 16px;
+	--radius-l: 26px;
+	--shadow-panel: 0 22px 60px rgba(20, 25, 27, 0.14);
+	--space-1: 6px;
+	--space-2: 12px;
+	--space-3: 18px;
+	--space-4: 26px;
+}
+
+/* ── 테마 프리셋 — data-theme 로 선택하거나, 값을 복사해 :root 에 직접 재정의 ── */
+
+/* 관제실(head console) — 다크 */
+[data-theme='console'] {
+	--bg: #101418;
+	--ink: #e8ecef;
+	--muted: #8b969e;
+	--line: rgba(232, 236, 239, 0.14);
+	--panel: #1a2026;
+	--accent: #d9ff61;
+}
+
+/* 페이퍼(wardrobe) — 크림 에디토리얼 */
+[data-theme='paper'] {
+	--bg: #ece9e2;
+	--ink: #182022;
+	--muted: #697274;
+	--line: rgba(24, 32, 34, 0.16);
+	--panel: #f8f5ec;
+	--accent: #17283a;
+}
+
+/* 세피아(library) — 서재 */
+[data-theme='sepia'] {
+	--bg: #efe8da;
+	--ink: #2b2118;
+	--muted: #7d6f5c;
+	--line: rgba(43, 33, 24, 0.18);
+	--panel: #f7f1e4;
+	--accent: #c49343;
+}
